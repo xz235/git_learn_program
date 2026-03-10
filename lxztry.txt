@@ -1,0 +1,11 @@
+git fetch git_learn_program
+
+git checkout -b feature/lxz-page git_learn_program/main
+
+git add .
+git commit -m "complete  xxx"
+
+git fetch git_learn_program
+git rebase git_learn_program/main
+
+git push -u git_learn_program feature/my-feature
